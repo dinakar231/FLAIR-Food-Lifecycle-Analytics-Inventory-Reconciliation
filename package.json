@@ -1,0 +1,12 @@
+{
+  "name": "flair-erp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./static/src/input.css -o ./static/css/flair.css --minify",
+    "watch:css": "tailwindcss -i ./static/src/input.css -o ./static/css/flair.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
